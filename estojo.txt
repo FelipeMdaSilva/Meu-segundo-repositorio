@@ -1,0 +1,3 @@
+lápis
+caneta
+borracha
